@@ -16,10 +16,3 @@
 4. Source: Deploy from a branch.
 5. Branch: main, folder: /root.
 6. Откройте ссылку вида `https://USER.github.io/REPO/`.
-
-## Электронный дневник
-
-- [Открыть дневник](https://alextopgg228-cmyk.github.io/school-portal/diary/)
-- [Скачать WPF, SQL и исходники](https://github.com/alextopgg228-cmyk/school-portal/releases/tag/diary-v1.1.0)
-
-Дневник на GitHub Pages работает в демонстрационном режиме. Общая база оценок доступна при отдельном развёртывании ASP.NET Core API и Microsoft SQL Server.
